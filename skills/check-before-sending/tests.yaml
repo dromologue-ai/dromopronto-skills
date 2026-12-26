@@ -1,7 +1,7 @@
 # Tests for check-before-sending. The shape of this file is stated in
 # free-skills/README.md.
 skill: check-before-sending
-version: 1.0.0
+version: 1.1.2
 good: references/worked-example.md
 require:
   - id: summary-counts

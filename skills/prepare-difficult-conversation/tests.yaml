@@ -5,7 +5,7 @@
 # patterns can fail. `read_for` lists what a person or a grading model reads
 # for, because no pattern can.
 skill: prepare-difficult-conversation
-version: 1.0.0
+version: 1.1.2
 good: references/worked-example.md
 require:
   - id: purpose
