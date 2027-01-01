@@ -1,6 +1,16 @@
-# Three free AI skills for everyday work
+# Dromopronto skills
 
-Simple skills that make your AI app better at three jobs professionals do every week. Each is one folder with a `SKILL.md`,
+[Dromopronto](https://dromopronto.ai/?utm_source=github&utm_medium=directory&utm_campaign=connect-skill) is a library of free
+skills for everyday work. The [Dromopronto library skill](skills/pronto-library/SKILL.md) connects your AI app to it: ask for
+help with a job, and your app searches the library, shows you what it found, and installs the skills you choose. You sign in with a
+free account the first time. The app connects to `https://dromopronto.ai/mcp`, and the
+[connection guide](https://dromopronto.ai/connector?utm_source=github&utm_medium=directory&utm_campaign=connect-skill) gives the steps.
+
+To add it with the skills command line: `npx skills add dromologue-ai/dromopronto-skills --skill pronto-library`
+
+## Three skills to try
+
+These make your AI app better at three jobs professionals do every week. Each is one folder with a `SKILL.md`,
 a worked example and tests, in the open [Agent Skills](https://agentskills.io) format, so it works in Claude, ChatGPT,
 Copilot and other apps that take skills.
 
@@ -12,7 +22,7 @@ Copilot and other apps that take skills.
 
 ## Use one
 
-With the skills command line: `npx skills add dromologue-ai/dromopronto-skills`
+For all of them, with the skills command line: `npx skills add dromologue-ai/dromopronto-skills`
 
 In Claude: download the skill's folder as a zip and add it under Settings, Capabilities, Skills. Then ask for the job in your
 own words, for example "Check this client update before I send it."
