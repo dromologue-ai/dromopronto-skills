@@ -1,6 +1,6 @@
 ---
 name: pronto-library
-description: Search Dromopronto's library, collect the practices and measures you want, check the collection and deliver it into your project as a signed bundle, from the command line or over MCP.
+description: Search Dromopronto's library, collect the practices and measures you want, check the collection and deliver it into your project as a signed bundle, from the command line or over MCP. Use when someone asks to find, install, update, collect or rate a skill, practice or measure from Dromopronto, or to share one of their own.
 ---
 
 # Dromopronto library
